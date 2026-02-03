@@ -1,0 +1,35 @@
+header img{
+    height: 250px;
+    
+}
+header{
+    text-align: center;
+    background-color: rgb(155, 82, 14);
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 3px 3px 3px rgb(87, 44, 1);
+    height: 350px;
+}
+nav{
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 5px;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(150, 218, 218);
+    padding: 5px 20px;
+    font-family: 'Agbalumo';font-size: 22px;
+    background-color: rgb(255, 102, 0);
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 2px 2px;
+
+}
+nav :hover{
+    color:orange ;
+    background-color: rgb(145, 219, 219);
+    transition: 0.5s;
+    border-radius: 5px 5px 5px 5px;
+}
+body{
+    background-color: rgb(241, 122, 43);
+}
